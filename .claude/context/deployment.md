@@ -1,12 +1,12 @@
 ---
-generated-from-commit: 8a04bc2b2c00b21e10a210564581175e7a07f27d
+generated-from-commit: 4b7ed0416fc92c25651e2afd75c8c2ff5a7e4183
 generated-from-branch: main
 generated-date: 2026-06-11
 covers-paths:
   - rodrain_es9023_trattazione.tex
   - scripts/**
   - .latexmkrc
-last-verified-commit: 8a04bc2b2c00b21e10a210564581175e7a07f27d
+last-verified-commit: 4b7ed0416fc92c25651e2afd75c8c2ff5a7e4183
 ---
 
 # Deployment
